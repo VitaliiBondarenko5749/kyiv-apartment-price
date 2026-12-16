@@ -1,0 +1,420 @@
+{
+  "characteristics": {
+    "209": {
+      "name_uk": "кімнат",
+      "type": "text",
+      "field": "rooms_count"
+    },
+    "118": {
+      "name_uk": "тип стін",
+      "type": "select",
+      "field": "wall_type"
+    },
+    "214": {
+      "name_uk": "загальна, м²",
+      "type": "text",
+      "field": "total_square_meters"
+    },
+    "216": {
+      "name_uk": "житлова, м²",
+      "type": "text",
+      "field": "living_square_meters"
+    },
+    "218": {
+      "name_uk": "площа кухні, м²",
+      "type": "text",
+      "field": "kitchen_square_meters"
+    },
+    "227": {
+      "name_uk": "поверх",
+      "type": "select",
+      "field": "floor"
+    },
+    "228": {
+      "name_uk": "поверховість",
+      "type": "select",
+      "field": "floors_count"
+    },
+    "1501": {
+      "name_uk": "кухня-студія",
+      "type": "checkbox",
+      "field": ""
+    },
+    "1502": {
+      "name_uk": "багаторівнева",
+      "type": "checkbox",
+      "field": ""
+    },
+    "1503": {
+      "name_uk": "з мансардою",
+      "type": "checkbox",
+      "field": ""
+    },
+    "1504": {
+      "name_uk": "пентхаус",
+      "type": "checkbox",
+      "field": ""
+    },
+    "1646": {
+      "name_uk": "без меблів",
+      "type": "checkbox",
+      "field": ""
+    },
+    "443": {
+      "name_uk": "рік побудови",
+      "type": "select",
+      "field": ""
+    },
+    "1607": {
+      "name_uk": "Розмір комунальних",
+      "type": "text",
+      "field": ""
+    },
+    "1608": {
+      "name_uk": "Розмір комунальних",
+      "type": "text",
+      "field": ""
+    },
+    "2001": {
+      "name_uk": "єОселя",
+      "type": "checkbox",
+      "field": "e_oselia"
+    },
+    "2064": {
+      "name_uk": "єВідновлення",
+      "type": "checkbox",
+      "field": "e_vidnovlenya"
+    },
+    "274": {
+      "name_uk": "Розстрочка / кредит",
+      "type": "checkbox",
+      "field": ""
+    },
+    "2143": {
+      "name_uk": "Житловий ваучер",
+      "type": "checkbox",
+      "field": "housing_voucher"
+    },
+    "234": {
+      "name_uk": "ціна",
+      "type": "text",
+      "field": "price"
+    },
+    "1011": {
+      "name_uk": "ціна договірна",
+      "type": "checkbox",
+      "field": "is_negotiable"
+    },
+    "242": {
+      "name_uk": "тип валюти",
+      "type": "select",
+      "field": "currency_type"
+    },
+    "1315": {
+      "name_uk": "Переуступка",
+      "type": "checkbox",
+      "field": ""
+    },
+    "247": {
+      "name_uk": "ціна за",
+      "type": "select",
+      "field": "price_type"
+    },
+    "1464": {
+      "name_uk": "стартова ціна",
+      "type": "checkbox",
+      "field": "start_price"
+    },
+    "273": {
+      "name_uk": "можливий торг",
+      "type": "checkbox",
+      "field": "is_bargain"
+    },
+    "1437": {
+      "name_uk": "тип пропозиції",
+      "type": "select",
+      "field": ""
+    },
+    "2021": {
+      "name_uk": "без комісії",
+      "type": "checkbox",
+      "field": "without_commission"
+    },
+    "2014": {
+      "name_uk": "Комісія",
+      "type": "text",
+      "field": "commission"
+    },
+    "1792": {
+      "name_uk": "Реєстраційний номер",
+      "type": "text",
+      "field": ""
+    }
+  },
+  "values": {
+    "108": {
+      "name_uk": "цегла",
+      "parent_id": "118"
+    },
+    "109": {
+      "name_uk": "силікатна цегла",
+      "parent_id": "118"
+    },
+    "110": {
+      "name_uk": "панель",
+      "parent_id": "118"
+    },
+    "111": {
+      "name_uk": "піноблок",
+      "parent_id": "118"
+    },
+    "113": {
+      "name_uk": "моноліт",
+      "parent_id": "118"
+    },
+    "114": {
+      "name_uk": "ракушняк",
+      "parent_id": "118"
+    },
+    "115": {
+      "name_uk": "монолітно-цегляний",
+      "parent_id": "118"
+    },
+    "116": {
+      "name_uk": "монолітно-блоковий",
+      "parent_id": "118"
+    },
+    "117": {
+      "name_uk": "дерево та цегла",
+      "parent_id": "118"
+    },
+    "1439": {
+      "name_uk": "інкерманський камінь",
+      "parent_id": "118"
+    },
+    "1446": {
+      "name_uk": "бутовий камінь",
+      "parent_id": "118"
+    },
+    "1462": {
+      "name_uk": "газобетон",
+      "parent_id": "118"
+    },
+    "1466": {
+      "name_uk": "керамзітобетон",
+      "parent_id": "118"
+    },
+    "1467": {
+      "name_uk": "монолітно-каркасний",
+      "parent_id": "118"
+    },
+    "1472": {
+      "name_uk": "керамічний блок",
+      "parent_id": "118"
+    },
+    "1613": {
+      "name_uk": "армований залізобетон",
+      "parent_id": "118"
+    },
+    "1614": {
+      "name_uk": "збірний залізобетон",
+      "parent_id": "118"
+    },
+    "1615": {
+      "name_uk": "армована 3D панель",
+      "parent_id": "118"
+    },
+    "1616": {
+      "name_uk": "газоблок",
+      "parent_id": "118"
+    },
+    "1617": {
+      "name_uk": "безкаркасний",
+      "parent_id": "118"
+    },
+    "1618": {
+      "name_uk": "СІП",
+      "parent_id": "118"
+    },
+    "1619": {
+      "name_uk": "збірно-монолітний",
+      "parent_id": "118"
+    },
+    "1620": {
+      "name_uk": "керамічна цегла",
+      "parent_id": "118"
+    },
+    "1621": {
+      "name_uk": "залізобетон",
+      "parent_id": "118"
+    },
+    "1622": {
+      "name_uk": "облицювальна цегла",
+      "parent_id": "118"
+    },
+    "1623": {
+      "name_uk": "каркасно-кам'яний",
+      "parent_id": "118"
+    },
+    "1625": {
+      "name_uk": "монолітний залізобетон",
+      "parent_id": "118"
+    },
+    "1631": {
+      "name_uk": "блочно-цегляний",
+      "parent_id": "118"
+    },
+    "1782": {
+      "name_uk": "каркасний",
+      "parent_id": "118"
+    },
+    "1793": {
+      "name_uk": "полістиролбетон",
+      "parent_id": "118"
+    },
+    "1961": {
+      "name_uk": "червона цегла",
+      "parent_id": "118"
+    },
+    "1962": {
+      "name_uk": "натуральний брус",
+      "parent_id": "118"
+    },
+    "1963": {
+      "name_uk": "костробетон",
+      "parent_id": "118"
+    },
+    "1964": {
+      "name_uk": "термоблок",
+      "parent_id": "118"
+    },
+    "1989": {
+      "name_uk": "MiTek",
+      "parent_id": "118"
+    },
+    "1990": {
+      "name_uk": "каркасно-панельний",
+      "parent_id": "118"
+    },
+    "435": {
+      "name_uk": "1990-2000",
+      "parent_id": "443"
+    },
+    "436": {
+      "name_uk": "1980-1989",
+      "parent_id": "443"
+    },
+    "437": {
+      "name_uk": "1970-1979",
+      "parent_id": "443"
+    },
+    "441": {
+      "name_uk": "до 1917",
+      "parent_id": "443"
+    },
+    "442": {
+      "name_uk": "не вказано",
+      "parent_id": "443"
+    },
+    "1468": {
+      "name_uk": "2017",
+      "parent_id": "443"
+    },
+    "1469": {
+      "name_uk": "2018",
+      "parent_id": "443"
+    },
+    "1470": {
+      "name_uk": "2019",
+      "parent_id": "443"
+    },
+    "1471": {
+      "name_uk": "2020",
+      "parent_id": "443"
+    },
+    "1751": {
+      "name_uk": "2021",
+      "parent_id": "443"
+    },
+    "1752": {
+      "name_uk": "2022",
+      "parent_id": "443"
+    },
+    "1783": {
+      "name_uk": "2001-2010",
+      "parent_id": "443"
+    },
+    "1784": {
+      "name_uk": "2011-2015",
+      "parent_id": "443"
+    },
+    "1789": {
+      "name_uk": "2016",
+      "parent_id": "443"
+    },
+    "1791": {
+      "name_uk": "1917-1969",
+      "parent_id": "443"
+    },
+    "1873": {
+      "name_uk": "2023",
+      "parent_id": "443"
+    },
+    "1874": {
+      "name_uk": "2024",
+      "parent_id": "443"
+    },
+    "1875": {
+      "name_uk": "2025",
+      "parent_id": "443"
+    },
+    "1876": {
+      "name_uk": "Здача в 2026",
+      "parent_id": "443"
+    },
+    "1995": {
+      "name_uk": "Здача в 2027",
+      "parent_id": "443"
+    },
+    "2100": {
+      "name_uk": "Здача в 2028",
+      "parent_id": "443"
+    },
+    "239": {
+      "name_uk": "$",
+      "parent_id": "242"
+    },
+    "240": {
+      "name_uk": "грн",
+      "parent_id": "242"
+    },
+    "241": {
+      "name_uk": "€",
+      "parent_id": "242"
+    },
+    "252": {
+      "name_uk": "за об'єкт",
+      "parent_id": "247"
+    },
+    "253": {
+      "name_uk": "за кв.м.",
+      "parent_id": "247"
+    },
+    "1434": {
+      "name_uk": "Від посередника",
+      "parent_id": "1437"
+    },
+    "1436": {
+      "name_uk": "Від власника",
+      "parent_id": "1437"
+    },
+    "1473": {
+      "name_uk": "Від представника забудовника",
+      "parent_id": "1437"
+    },
+    "1506": {
+      "name_uk": "Від забудовника",
+      "parent_id": "1437"
+    }
+  }
+}

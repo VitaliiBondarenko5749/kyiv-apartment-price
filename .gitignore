@@ -1,0 +1,15 @@
+# Ключ доступу DIM.RIA. У репозиторій не входить.
+config/domria_api_key.txt
+
+# Сирі картки і таблиці оголошень. Їх збирають локально.
+code/data/raw/*.jsonl
+code/data/processed/*.csv
+
+# Середовище і службові файли
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+*.log
